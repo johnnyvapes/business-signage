@@ -14,7 +14,7 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Nov 29, 2026 05:59 PM CST",
+  "updated_local": "Nov 30, 2026 01:57 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
@@ -83,9 +83,9 @@
       "roadway": "US 51 ",
       "description": "US 51 SB WIS 29 West to WIS 29 East",
       "normal_minutes": "8",
-      "current_minutes": "9",
+      "current_minutes": "8",
       "delay_minutes": "0",
-      "status": "Moderate",
+      "status": "Normal",
       "waypoints": [
         [
           45.025207,
@@ -263,15 +263,15 @@
       "description": "Roadwork - Mainline Various Lanes Closed on WIS 29 EB from 48TH AVE (BRIDGE CROSSING) to ON RAMP FROM SHERMAN ST",
       "severity": "Unknown",
       "event_type": "roadwork",
-      "latitude": 44.9537389289365,
-      "longitude": -89.6968718440969,
+      "latitude": 44.9539346,
+      "longitude": -89.6983814,
       "last_updated": 1795446044,
       "lanes_affected": "2 lane(s) of 4 blocked.",
       "is_full_closure": false,
       "event_subtype": "roadwork",
-      "encoded_polyline": "{_kqGl|mbPVal@IcjBFiCPeCZyBd@uBn@oBx@eBbA_BfAoA`Ay@`B_A~Ai@",
-      "latitude_secondary": 44.9536191969291,
-      "longitude_secondary": -89.6896574147064
+      "encoded_polyline": "aakqGzenbPFoI?kAD}E?cGLuSD{E@sF?wHAqJAgMAqJAwBAaL?mIAqFAuAAiG@eBAq@BgBBmAFyALeAHg@\\kBb@cBVy@DGZ_AVi@r@iAt@aAh@i@d@g@HETKp@g@~@g@r@Qn@Q",
+      "latitude_secondary": 44.9538907,
+      "longitude_secondary": -89.696698
     },
     {
       "id": 837062,
