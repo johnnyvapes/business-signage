@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Nov 30, 2026 03:15 PM CST",
+  "updated_local": "Dec 1, 2026 04:43 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 14,
+  "incident_count": 17,
   "segments": [
     {
       "id": "803",
@@ -83,9 +83,9 @@
       "roadway": "US 51 ",
       "description": "US 51 SB WIS 29 West to WIS 29 East",
       "normal_minutes": "8",
-      "current_minutes": "8",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "25",
+      "delay_minutes": "17",
+      "status": "Very Slow",
       "waypoints": [
         [
           45.025207,
@@ -110,9 +110,9 @@
       "roadway": "US 51 ",
       "description": "US 51 SB County WW to WIS 29 West",
       "normal_minutes": "4",
-      "current_minutes": "4",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "21",
+      "delay_minutes": "17",
+      "status": "Very Slow",
       "waypoints": [
         [
           45.025333,
@@ -425,6 +425,57 @@
       "encoded_polyline": "w{_qGrxbbPn@_EZkGCaEU_E_@mC",
       "latitude_secondary": 44.8965196699711,
       "longitude_secondary": -89.6389765315614
+    },
+    {
+      "id": 842604,
+      "roadway": "WI-B51",
+      "direction": "S",
+      "description": "Roadwork - Mainline Full Closure on WIS B51 SB from W BRIDGE ST to CLARK ST. Detour: West on W. Bridge Street to N. 17th Ave. South on N. 17th Avenue to W. Thomas St. East on W. Thomas St. to S. Third Aven.",
+      "severity": "Unknown",
+      "event_type": "closures",
+      "latitude": 44.9700844864932,
+      "longitude": -89.6395400532147,
+      "last_updated": 1796075747,
+      "lanes_affected": "All lanes closed.",
+      "is_full_closure": true,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "_fnqGbvbbP|@@fGEbHDhH?hHKbH?lEDpDEvB?",
+      "latitude_secondary": 44.9697734731978,
+      "longitude_secondary": -89.6395485927676
+    },
+    {
+      "id": 842605,
+      "roadway": "WI-52",
+      "direction": "W",
+      "description": "Roadwork - Mainline Full Closure on WIS 52 WB from 1ST AVE to 17TH AVE S (NB). Detour: North on S. First Ave (51 Bus North) to Bridge Street. West on Bridge Street to   N. 17th Street. South on N. 17th Street to Stewart Ave. Right on Stewart Ave (52 WB)",
+      "severity": "Unknown",
+      "event_type": "closures",
+      "latitude": 44.9598555382558,
+      "longitude": -89.6369163427191,
+      "last_updated": 1796075747,
+      "lanes_affected": "All lanes closed.",
+      "is_full_closure": true,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "cflqGvebbPV^tAxEl@xAd@rDAtM?tMClF?fF?tFFrFCrGGzS[~Ek@|C",
+      "latitude_secondary": 44.9597393032411,
+      "longitude_secondary": -89.6370771495185
+    },
+    {
+      "id": 842606,
+      "roadway": "WI-52",
+      "direction": "E",
+      "description": "Roadwork - Mainline Full Closure on WIS 52 EB from 17TH AVE S (SB) to 1ST ST. Detour: 51B SB west on W. Bridge Street to N. 17th Ave. South on N. 17th Avenue to W. Thomas Street. East on W. Thomas Street to Grand Avenue (US 51)",
+      "severity": "Unknown",
+      "event_type": "closures",
+      "latitude": 44.9592610070842,
+      "longitude": -89.655501972562,
+      "last_updated": 1796075747,
+      "lanes_affected": "All lanes closed.",
+      "is_full_closure": true,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "kblqGzyebPb@_CZ_FF{SBsGGsF?uF?gFBmF?uM@uMe@sDm@yAuAyEW_@W}@g@_CUiCD_@TsCd@oCFSbA}CfAiD~@eDP_@",
+      "latitude_secondary": 44.9590843729747,
+      "longitude_secondary": -89.6548588793926
     }
   ]
 }

@@ -14,20 +14,20 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Nov 30, 2026 03:15 PM CST",
+  "updated_local": "Dec 1, 2026 04:43 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 10,
+  "incident_count": 12,
   "segments": [
     {
       "id": "4008",
       "roadway": "I-41 ",
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
-      "current_minutes": "17",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "16",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.451904,
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "20",
-      "delay_minutes": "3",
-      "status": "Moderate",
+      "current_minutes": "17",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524762,
@@ -301,8 +301,8 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "18",
-      "delay_minutes": "3",
+      "current_minutes": "16",
+      "delay_minutes": "1",
       "status": "Moderate",
       "waypoints": [
         [
@@ -576,6 +576,40 @@
       "encoded_polyline": "q~jnGridxOjFcSvMcd@vQ_l@nIqZrA}H\\_IVwVBsA@kA",
       "latitude_secondary": 44.4608276049381,
       "longitude_secondary": -88.0061602034449
+    },
+    {
+      "id": 842627,
+      "roadway": "WI-172",
+      "direction": "E",
+      "description": "Roadwork - Mainline Moving Lane Closure on WIS 172 EB from H BROADWAY ST (BRIDGE CROSSING) to STH57-RIVERSIDE DR-FOX R (BRIDGE CROSSING). Daily from 12/04/2026 to 12/04/2026, 12:00 AM - 05:00 AM, F",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.4770623596577,
+      "longitude": -88.0532811101526,
+      "last_updated": 1796075747,
+      "lanes_affected": "No Data",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "s|mnG~{lxOnFis@hCmSjDsP",
+      "latitude_secondary": 44.4758597233682,
+      "longitude_secondary": -88.0449143952572
+    },
+    {
+      "id": 842712,
+      "roadway": "WI-29",
+      "direction": "W",
+      "description": "Roadwork - Mainline Right Lane Closed on WIS 29 WB from PERKINS AVE to TAYLOR ST. Daily from 12/03/2026 to 12/08/2026, 09:00 AM - 03:30 PM, M, T, Th, F (excluding Sun, Sat)",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.5317480206659,
+      "longitude": -88.0650901617964,
+      "last_updated": 1796075747,
+      "lanes_affected": "1 lane(s) of 2 blocked.",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "mrxnGxeoxOy@fDgAxFw@dB_EjPyC~Lg@hAKKQ?OLGJEj@R`@Ij@Qx@GP",
+      "latitude_secondary": 44.5320362064164,
+      "longitude_secondary": -88.0659287079616
     }
   ]
 }
