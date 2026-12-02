@@ -14,20 +14,20 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Dec 1, 2026 04:43 AM CST",
+  "updated_local": "Dec 2, 2026 02:49 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 10,
+  "incident_count": 11,
   "segments": [
     {
       "id": "4008",
       "roadway": "I-41 ",
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
-      "current_minutes": "16",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "17",
+      "delay_minutes": "1",
+      "status": "Moderate",
       "waypoints": [
         [
           44.451904,
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "17",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "20",
+      "delay_minutes": "3",
+      "status": "Moderate",
       "waypoints": [
         [
           44.524762,
@@ -301,8 +301,8 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "16",
-      "delay_minutes": "1",
+      "current_minutes": "18",
+      "delay_minutes": "3",
       "status": "Moderate",
       "waypoints": [
         [
@@ -340,9 +340,9 @@
       "roadway": "I-43 ",
       "description": "Sign 512 I-43 NB to Lineville Rd via 172/41",
       "normal_minutes": "14",
-      "current_minutes": "14",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "15",
+      "delay_minutes": "1",
+      "status": "Moderate",
       "waypoints": [
         [
           44.438107,
@@ -576,6 +576,23 @@
       "encoded_polyline": "mrxnGxeoxOy@fDgAxFw@dB_EjPyC~Lg@hAKKQ?OLGJEj@R`@Ij@Qx@GP",
       "latitude_secondary": 44.5320362064164,
       "longitude_secondary": -88.0659287079616
+    },
+    {
+      "id": 843500,
+      "roadway": "WI-32",
+      "direction": "S",
+      "description": "Roadwork - Mainline Right Shoulder Closed on WIS 32 SB from TO WIS 32 NB to MANCAL RD. Daily from 12/08/2026 to 12/09/2026, 07:30 AM - 02:00 PM, T, W",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.4285547610385,
+      "longitude": -88.0691528017748,
+      "last_updated": 1796161510,
+      "lanes_affected": "1 lane(s) of 2 blocked.",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "mmdnGd_pxOX\\PLb@Xn@f@\\Tv@r@nAfAtDpCl_Apq@~JxHhWnQbHxDr@DxXvMrFjCfJdDvEpBbL~CdG~@xl@PlOMlhAPzQLll@AvgCSdVDbUJbZjAnHdAfFjAvo@lVpDrApIp@bU`@jEDD^RNVGL]tCDfLX`fAlQpYpElGdBpHjAhCJzh@|JdP|CbGrB|`Avb@vxAlo@t]lNvB~APJpCr@lARJVxh@tUnDtA",
+      "latitude_secondary": 44.4284171306337,
+      "longitude_secondary": -88.0692994522104
     }
   ]
 }
