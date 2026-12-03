@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 2, 2026 02:49 AM CST",
+  "updated_local": "Dec 3, 2026 05:20 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 17,
+  "incident_count": 13,
   "segments": [
     {
       "id": "803",
@@ -83,9 +83,9 @@
       "roadway": "US 51 ",
       "description": "US 51 SB WIS 29 West to WIS 29 East",
       "normal_minutes": "8",
-      "current_minutes": "9",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "8",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           45.025207,
@@ -110,9 +110,9 @@
       "roadway": "US 51 ",
       "description": "US 51 SB County WW to WIS 29 West",
       "normal_minutes": "4",
-      "current_minutes": "5",
-      "delay_minutes": "1",
-      "status": "Slow",
+      "current_minutes": "4",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           45.025333,
@@ -188,40 +188,6 @@
     }
   ],
   "incidents": [
-    {
-      "id": 709172,
-      "roadway": "County Rd J",
-      "direction": "S",
-      "description": "Roadwork - Local Road Full Closure on County Rd J SB from River Rd to Callon Ave. Detour: SB: From CTH J take CTH N east until CTH Q. Head south on CTH Q until STH 29. Take STH 29 west until CTH J.",
-      "severity": "Unknown",
-      "event_type": "closures",
-      "latitude": 44.9035224411678,
-      "longitude": -89.5058528570795,
-      "last_updated": 1786652020,
-      "lanes_affected": "All lanes closed.",
-      "is_full_closure": true,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "_faqGprhaPrLT",
-      "latitude_secondary": 44.9013402799038,
-      "longitude_secondary": -89.5059648342099
-    },
-    {
-      "id": 709173,
-      "roadway": "County Rd J",
-      "direction": "N",
-      "description": "Roadwork - Local Road Full Closure on County Rd J NB from Callon Ave to River Rd. Detour: NB: Take STH 29 East to CTH Q Exit. Head north on CTH Q until CTH N. At CTH N head west until CTH J.",
-      "severity": "Unknown",
-      "event_type": "closures",
-      "latitude": 44.9012262850757,
-      "longitude": -89.5059691995641,
-      "last_updated": 1786652020,
-      "lanes_affected": "All lanes closed.",
-      "is_full_closure": true,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "uw`qGhshaP{IQ",
-      "latitude_secondary": 44.9029744104438,
-      "longitude_secondary": -89.5058778342197
-    },
     {
       "id": 837059,
       "roadway": "US-51",
@@ -391,40 +357,6 @@
       "encoded_polyline": "qo_qGx~|aPO|@oCrOuAzKiE|X_AtMQrFIjc@e@tUE`ZWpEk@nEuAlFoBrEgC`E",
       "latitude_secondary": 44.8948878549884,
       "longitude_secondary": -89.6105184757918
-    },
-    {
-      "id": 839210,
-      "roadway": "WI-29",
-      "direction": "W",
-      "description": "Roadwork - System Interchange Various Lanes Closed on WIS 29 WB at WIS 29 WB TO I-39/US 51 SB (E-S). Daily from 12/02/2026 to 12/03/2026, 08:00 AM - 06:00 PM, W, Th",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.8977826386254,
-      "longitude": -89.6339853986394,
-      "last_updated": 1795633714,
-      "lanes_affected": "1 lane(s) of 3 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "cb`qGlsabP??",
-      "latitude_secondary": 44.8977826386254,
-      "longitude_secondary": -89.6339853986394
-    },
-    {
-      "id": 839211,
-      "roadway": "WI-29",
-      "direction": "E",
-      "description": "Roadwork - Mainline Various Lanes Closed on WIS 29 EB from WIS 29 (BRIDGE CROSSING) to WIS 29 (BRIDGE CROSSING). Daily from 12/02/2026 to 12/03/2026, 08:00 AM - 06:00 PM, W, Th",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.8967596125387,
-      "longitude": -89.6399425746734,
-      "last_updated": 1795633714,
-      "lanes_affected": "2 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "w{_qGrxbbPn@_EZkGCaEU_E_@mC",
-      "latitude_secondary": 44.8965196699711,
-      "longitude_secondary": -89.6389765315614
     },
     {
       "id": 842604,

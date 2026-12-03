@@ -14,20 +14,20 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 2, 2026 02:49 AM CST",
+  "updated_local": "Dec 3, 2026 05:20 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 13,
+  "incident_count": 12,
   "segments": [
     {
       "id": "4008",
       "roadway": "I-41 ",
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
-      "current_minutes": "17",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "16",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.451904,
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "20",
-      "delay_minutes": "3",
-      "status": "Moderate",
+      "current_minutes": "17",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524762,
@@ -301,8 +301,8 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "18",
-      "delay_minutes": "3",
+      "current_minutes": "16",
+      "delay_minutes": "1",
       "status": "Moderate",
       "waypoints": [
         [
@@ -340,9 +340,9 @@
       "roadway": "I-43 ",
       "description": "Sign 512 I-43 NB to Lineville Rd via 172/41",
       "normal_minutes": "14",
-      "current_minutes": "15",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "14",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.438107,
@@ -542,23 +542,6 @@
       "encoded_polyline": "izjnG`~cxOiSfv@QRsNhh@",
       "latitude_secondary": 44.464580991125,
       "longitude_secondary": -88.0163736859662
-    },
-    {
-      "id": 839226,
-      "roadway": "US-41",
-      "direction": "S",
-      "description": "Roadwork - Mainline Left Lane Closed on US 41 SB from NORFIELD ROAD (BRIDGE CROSSING) to OFF RAMP TO COUNTY B. Daily from 12/02/2026 to 12/02/2026, 09:00 AM - 02:00 PM, W",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.6612961988341,
-      "longitude": -88.050328707325,
-      "last_updated": 1795633714,
-      "lanes_affected": "2 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "c|qoGpilxOnGEbVKvYQpYG~Ge@tEkAd@E~HgDtP_IzGyB`AQ",
-      "latitude_secondary": 44.659943276267,
-      "longitude_secondary": -88.0503040788005
     },
     {
       "id": 839229,
