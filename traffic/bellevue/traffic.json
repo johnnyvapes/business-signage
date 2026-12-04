@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Dec 4, 2026 01:48 AM CST",
+  "updated_local": "Dec 4, 2026 10:53 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 17,
+  "incident_count": 16,
   "segments": [
     {
       "id": "4008",
@@ -223,9 +223,9 @@
       "roadway": "I-43 ",
       "description": "Sign 510- NB I-43 @ S of Webster Ave to HWY 172",
       "normal_minutes": "9",
-      "current_minutes": "9",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "10",
+      "delay_minutes": "1",
+      "status": "Moderate",
       "waypoints": [
         [
           44.521963,
@@ -301,9 +301,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "15",
-      "delay_minutes": "0",
-      "status": "Normal",
+      "current_minutes": "16",
+      "delay_minutes": "1",
+      "status": "Moderate",
       "waypoints": [
         [
           44.524684,
@@ -508,23 +508,6 @@
       "encoded_polyline": "ejwnG|lfxOdAcEp@}D",
       "latitude_secondary": 44.5249648430453,
       "longitude_secondary": -88.019171187099
-    },
-    {
-      "id": 842627,
-      "roadway": "WI-172",
-      "direction": "E",
-      "description": "Roadwork - Mainline Moving Lane Closure on WIS 172 EB from H BROADWAY ST (BRIDGE CROSSING) to STH57-RIVERSIDE DR-FOX R (BRIDGE CROSSING). Daily from 12/04/2026 to 12/04/2026, 12:00 AM - 05:00 AM, F",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.4770623596577,
-      "longitude": -88.0532811101526,
-      "last_updated": 1796075747,
-      "lanes_affected": "No Data",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "s|mnG~{lxOnFis@hCmSjDsP",
-      "latitude_secondary": 44.4758597233682,
-      "longitude_secondary": -88.0449143952572
     },
     {
       "id": 842712,
