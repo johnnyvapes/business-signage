@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 3, 2026 05:20 AM CST",
+  "updated_local": "Dec 4, 2026 01:48 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 13,
+  "incident_count": 12,
   "segments": [
     {
       "id": "803",
@@ -289,23 +289,6 @@
       "encoded_polyline": "k~`qGxucbPnCg@nFm@dDcAdDsBvCcD|BgE`BkF~@_GZkGCaEU_Ea@}CmAkGq@yEWaFA_GKcGHkc@PsFv@sK",
       "latitude_secondary": 44.9015790147916,
       "longitude_secondary": -89.6444064518736
-    },
-    {
-      "id": 837065,
-      "roadway": "US-51",
-      "direction": "N",
-      "description": "Roadwork - Mainline Various Lanes Closed on US 51 NB from I-39/US 51 NB TO WIS 29 EB (S-E) to IH-39 NB TERMINI",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.8865886153003,
-      "longitude": -89.64022616175,
-      "last_updated": 1795446044,
-      "lanes_affected": "2 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "e|}pGlzbbPmAMk[S{[PmDlA_CxA{BxAwDbC",
-      "latitude_secondary": 44.8869760062125,
-      "longitude_secondary": -89.6401600667095
     },
     {
       "id": 837066,
