@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 4, 2026 10:53 AM CST",
+  "updated_local": "Dec 4, 2026 05:49 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 12,
+  "incident_count": 11,
   "segments": [
     {
       "id": "803",
@@ -189,23 +189,6 @@
   ],
   "incidents": [
     {
-      "id": 837059,
-      "roadway": "US-51",
-      "direction": "N",
-      "description": "Roadwork - Mainline Various Lanes Closed on US 51 NB from IH-39 TERMINI NB (END CC) to BIG RIB RIVER (BRIDGE CROSSING)",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.9000042848304,
-      "longitude": -89.6426835139369,
-      "last_updated": 1795446044,
-      "lanes_affected": "2 lane(s) of 5 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "_p`qGvicbPmPnKqVzNmO`KwDxB_GdEgOtJmNrJiF`Duj@n]aLpGcBbAqDnBaHhDsHhCqHxByHjB}HzAwHhAyHx@yHj@cQd@aF?",
-      "latitude_secondary": 44.9005474884406,
-      "longitude_secondary": -89.6430725744068
-    },
-    {
       "id": 837060,
       "roadway": "US-51",
       "direction": "S",
@@ -238,23 +221,6 @@
       "encoded_polyline": "{_kqGl|mbPVal@IcjBFiCPeCZyBd@uBn@oBx@eBbA_BfAoA`Ay@`B_A~Ai@",
       "latitude_secondary": 44.9536191969291,
       "longitude_secondary": -89.6896574147064
-    },
-    {
-      "id": 837062,
-      "roadway": "US-51",
-      "direction": "N",
-      "description": "Roadwork - Mainline Various Lanes Closed on US 51 NB from BIG RIB RIVER (BRIDGE CROSSING) to ON RAMP FROM BRIDGE ST",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.9449161510137,
-      "longitude": -89.666664304951,
-      "last_updated": 1795446044,
-      "lanes_affected": "2 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "whiqGr_hbP_g@D_Xr@sCIqCc@mCy@kCqAaCgBuB{BuB{CuRi]{A{BcBoBiBaBqBsAsBcAyBu@wBc@}BUkE?cX~A_Y|A",
-      "latitude_secondary": 44.9459209207129,
-      "longitude_secondary": -89.6666679041311
     },
     {
       "id": 837063,
@@ -391,6 +357,23 @@
       "encoded_polyline": "kblqGzyebPb@_CZ_FF{SBsGGsF?uF?gFBmF?uM@uMe@sDm@yAuAyEW_@W}@g@_CUiCD_@TsCd@oCFSbA}CfAiD~@eDP_@",
       "latitude_secondary": 44.9590843729747,
       "longitude_secondary": -89.6548588793926
+    },
+    {
+      "id": 845689,
+      "roadway": "WI-29",
+      "direction": "E",
+      "description": "Roadwork - Ramp Full Closure on WIS 29 EB at ON RAMP FROM SHERMAN ST. Daily from 12/07/2026 to 12/07/2026, 09:00 AM - 12:00 PM, M",
+      "severity": "Unknown",
+      "event_type": "closures",
+      "latitude": 44.9513846095963,
+      "longitude": -89.667336449086,
+      "last_updated": 1796409017,
+      "lanes_affected": "All lanes closed.",
+      "is_full_closure": true,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "cqjqGzchbP??",
+      "latitude_secondary": 44.9513846095963,
+      "longitude_secondary": -89.667336449086
     }
   ]
 }
