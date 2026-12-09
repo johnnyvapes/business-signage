@@ -1,5 +1,25 @@
 [
   {
+    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKdVJsOUJhMk40V0dkUldIVlRZMGRLZDNBMWEwRRAB",
+    "place_id": "0x880337f8934db437:0",
+    "author": "steve gauthier",
+    "rating": 5.0,
+    "description": {
+      "en": "The owner was so nice and tried to help with the Juice of what he had I picked some up to try it out I hope they change the stupid law this guy is trying to run a business I hope his shelves will soon be filled   Hope they change the laws on the EJUICE I WILL go back."
+    },
+    "likes": 0,
+    "user_images": [],
+    "author_profile_url": "https://www.google.com/maps/contrib/102777840096296489347/reviews?hl=en",
+    "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocJCpeDsMmDx_zGVeQwHvczbTG9g946eAien0LszKEXiwl-Yh0Ei=w36-h36-p-rp-mo-br100",
+    "owner_responses": {},
+    "sub_ratings": {},
+    "created_date": "2026-12-09T15:48:53.021582+00:00",
+    "review_date": "2026-04-13T15:48:52+00:00",
+    "last_modified_date": "2026-12-09T15:48:53.021582+00:00",
+    "company": "Johnny Vapes Manitowoc",
+    "source": "Google Maps"
+  },
+  {
     "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNCcmFIM2VnEAE",
     "place_id": "0x880337f8934db437:0",
     "author": "Jessica",
@@ -13,9 +33,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocIKAeQoERK0q1pllUKP5mPiNSvUqtIr8Ml2P-GGAk6wsXwNew=w36-h36-p-rp-mo-ba12-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-07T12:27:56.881880+00:00",
-    "review_date": "2023-12-08T12:27:56+00:00",
-    "last_modified_date": "2026-12-07T12:27:56.881880+00:00",
+    "created_date": "2026-12-09T15:48:52.888458+00:00",
+    "review_date": "2023-12-10T15:48:52+00:00",
+    "last_modified_date": "2026-12-09T15:48:52.888458+00:00",
     "company": "Johnny Vapes Manitowoc",
     "source": "Google Maps"
   },
@@ -33,29 +53,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjXgV89QL8U3uv5zTEyrb8R5UA-JybgTwtPA6rKocnxByyjwwU4=w36-h36-p-rp-mo-ba12-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-07T12:27:56.728297+00:00",
-    "review_date": "2025-12-07T12:27:56+00:00",
-    "last_modified_date": "2026-12-07T12:27:56.728297+00:00",
-    "company": "Johnny Vapes Manitowoc",
-    "source": "Google Maps"
-  },
-  {
-    "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKdVJsOUJhMk40V0dkUldIVlRZMGRLZDNBMWEwRRAB",
-    "place_id": "0x880337f8934db437:0",
-    "author": "steve gauthier",
-    "rating": 5.0,
-    "description": {
-      "en": "The owner was so nice and tried to help with the Juice of what he had I picked some up to try it out I hope they change the stupid law this guy is trying to run a business I hope his shelves will soon be filled   Hope they change the laws on the EJUICE I WILL go back."
-    },
-    "likes": 0,
-    "user_images": [],
-    "author_profile_url": "https://www.google.com/maps/contrib/102777840096296489347/reviews?hl=en",
-    "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocJCpeDsMmDx_zGVeQwHvczbTG9g946eAien0LszKEXiwl-Yh0Ei=w36-h36-p-rp-mo-br100",
-    "owner_responses": {},
-    "sub_ratings": {},
-    "created_date": "2026-12-07T12:27:56.628365+00:00",
-    "review_date": "2026-04-11T12:27:56+00:00",
-    "last_modified_date": "2026-12-07T12:27:56.628365+00:00",
+    "created_date": "2026-12-09T15:48:52.685911+00:00",
+    "review_date": "2025-12-09T15:48:52+00:00",
+    "last_modified_date": "2026-12-09T15:48:52.685911+00:00",
     "company": "Johnny Vapes Manitowoc",
     "source": "Google Maps"
   },
@@ -73,9 +73,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjUQYSbgNBS89oVVn8xHzFIJ5ip3UZX0mYIAnyP2ZBssSuGvVE1v=w36-h36-p-rp-mo-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-07T12:27:56.443713+00:00",
-    "review_date": "2025-12-07T12:27:56+00:00",
-    "last_modified_date": "2026-12-07T12:27:56.443713+00:00",
+    "created_date": "2026-12-09T15:48:52.558736+00:00",
+    "review_date": "2025-12-09T15:48:52+00:00",
+    "last_modified_date": "2026-12-09T15:48:52.558736+00:00",
     "company": "Johnny Vapes Manitowoc",
     "source": "Google Maps"
   }
