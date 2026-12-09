@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 8, 2026 11:34 PM CST",
+  "updated_local": "Dec 9, 2026 02:38 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 1,
+  "incident_count": 0,
   "segments": [
     {
       "id": "803",
@@ -187,23 +187,5 @@
       ]
     }
   ],
-  "incidents": [
-    {
-      "id": 847969,
-      "roadway": "WI-29",
-      "direction": "E",
-      "description": "Roadwork - Ramp Full Closure on WIS 29 EB at ON RAMP FROM SHERMAN ST. Daily from 12/09/2026 to 12/09/2026, 09:00 AM - 12:00 PM, W",
-      "severity": "Unknown",
-      "event_type": "closures",
-      "latitude": 44.9513846095963,
-      "longitude": -89.667336449086,
-      "last_updated": 1796739322,
-      "lanes_affected": "All lanes closed.",
-      "is_full_closure": true,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "cqjqGzchbP??",
-      "latitude_secondary": 44.9513846095963,
-      "longitude_secondary": -89.667336449086
-    }
-  ]
+  "incidents": []
 }
