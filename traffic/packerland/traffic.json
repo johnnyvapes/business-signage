@@ -14,20 +14,20 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 8, 2026 02:16 PM CST",
+  "updated_local": "Dec 8, 2026 11:34 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 17,
+  "incident_count": 16,
   "segments": [
     {
       "id": "4008",
       "roadway": "I-41 ",
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
-      "current_minutes": "19",
-      "delay_minutes": "3",
-      "status": "Moderate",
+      "current_minutes": "62",
+      "delay_minutes": "46",
+      "status": "Very Slow",
       "waypoints": [
         [
           44.451904,
@@ -192,9 +192,9 @@
       "roadway": "I-43 ",
       "description": "Sign 510 I-43 NB @ S of Webster to Lineville Rd",
       "normal_minutes": "6",
-      "current_minutes": "7",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "6",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.521888,
@@ -223,9 +223,9 @@
       "roadway": "I-43 ",
       "description": "Sign 510- NB I-43 @ S of Webster Ave to HWY 172",
       "normal_minutes": "9",
-      "current_minutes": "11",
-      "delay_minutes": "2",
-      "status": "Slow",
+      "current_minutes": "9",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.521963,
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "23",
-      "delay_minutes": "6",
-      "status": "Slow",
+      "current_minutes": "17",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524762,
@@ -301,9 +301,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "23",
-      "delay_minutes": "8",
-      "status": "Very Slow",
+      "current_minutes": "16",
+      "delay_minutes": "1",
+      "status": "Moderate",
       "waypoints": [
         [
           44.524684,
@@ -508,23 +508,6 @@
       "encoded_polyline": "_k~nG~i|xOxCyJf@gB`Kq\\xd@e{Ad^ijA",
       "latitude_secondary": 44.5605120962872,
       "longitude_secondary": -88.1304250703956
-    },
-    {
-      "id": 842712,
-      "roadway": "WI-29",
-      "direction": "W",
-      "description": "Roadwork - Mainline Right Lane Closed on WIS 29 WB from PERKINS AVE to TAYLOR ST. Daily from 12/03/2026 to 12/08/2026, 09:00 AM - 03:30 PM, M, T, Th, F (excluding Sun, Sat)",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.5317480206659,
-      "longitude": -88.0650901617964,
-      "last_updated": 1796075747,
-      "lanes_affected": "1 lane(s) of 2 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "mrxnGxeoxOy@fDgAxFw@dB_EjPyC~Lg@hAKKQ?OLGJEj@R`@Ij@Qx@GP",
-      "latitude_secondary": 44.5320362064164,
-      "longitude_secondary": -88.0659287079616
     },
     {
       "id": 843500,
