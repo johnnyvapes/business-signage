@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 14, 2026 10:57 PM CST",
+  "updated_local": "Dec 15, 2026 07:01 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 15,
+  "incident_count": 17,
   "segments": [
     {
       "id": "4008",
@@ -301,8 +301,8 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "33",
-      "delay_minutes": "18",
+      "current_minutes": "34",
+      "delay_minutes": "19",
       "status": "Very Slow",
       "waypoints": [
         [
@@ -437,7 +437,7 @@
       "lanes_affected": "2 lane(s) of 4 blocked.",
       "is_full_closure": false,
       "event_subtype": "roadwork",
-      "encoded_polyline": "qyunGtxxwOu@tB}@bD]tA[xAQ|@S~@SxAU|AYpCS~BInAQtDGtB]jI_@vI[nH[vHc@fKIrBIbBO|BGjAMxAWbCUdBi@bDo@|CuAxF{@jDkIl\\_BrGqBhIoFfTYjA[pASr@}EzRU|@oC~KuDbO{D~OK`@Kd@[lAiA~EiCrLuC`NgBlIoBdJkFxVqGpZmB`Js@lD}@bE}@rDu@pCy@nCo@pBgC`HsA|CwAzCyAvCU\\m@dAwBhDiAdB_EfGgAzAoEzGmHvKaQ~VmBlC_CpDkEzGaCpD",
+      "encoded_polyline": "qyunGtxxwOu@tB}@bD]tA[xAQ|@S~@SxAU|AYpCS~BInAQtDGtB]jI_@vI[nH[vHc@fKIrBIbBO|BGjAMxAWbCUdBi@bDo@|CuAxF{@jDkIl\\_BrGqBhIoFfTYjA[pASr@}EzRU|@oC~KuDbO{D~OK`@Kd@[lAiA~EiCrLuC`NgBlIoBdJkFxVqGpZmB`Js@lD}@bE}@rDu@pCy@nCo@pBgC`HsA|CwAzCyAvCU\\m@dAwBhDiAdB_EfGgAzAoEzGmHvKaQ~VmBlC_CpDkEzGeCtD",
       "latitude_secondary": 44.5176083,
       "longitude_secondary": -87.9505155
     },
@@ -658,9 +658,43 @@
       "lanes_affected": "2 lane(s) of 4 blocked.",
       "is_full_closure": false,
       "event_subtype": "roadwork",
-      "encoded_polyline": "ue}nGnrkxOpCkEjG_KjBuCf@o@rAsBzBeDfKmOhKoOpP_WdO{TdA}AxDeGxCkFzAqCPa@x@_BxA{CvAcDd@eA`@gAb@oAdA{Cf@_Bb@{Aj@sB^_BZqAh@cCrAiGDW~@kEbBcIzEaUjCcM~AwHnBgJ|BuK`B{H`BwHz@yDlBkIJc@Ja@~BoJ|@qDdB_HbCyJhAuELa@Ps@hAqEtAgFlAsETu@Rw@d@_BvDuNnH}YlH}YnAcFfAmEx@yDb@eCR_BRaBRoBNaBDmAHaAHgBHsBNuCHoBJsBVcIb@iKd@yKL}CZ}GF{@TmCPcBRwAXqBh@}CZyAVgAz@yCt@wBl@}Ap@}A^w@tBwDd@y@z@mAzAoBzAiB",
+      "encoded_polyline": "ue}nGnrkxOpCkEjG_KjBuCf@o@rAsBzBeDfKmOhKoOpP_WdO{TdA}AxDeGxCkFzAqCPa@x@_BxA{CvAcDd@eA`@gAb@oAdA{Cf@_Bb@{Aj@sB^_BZqAh@cCrAiGDW~@kEbBcIzEaUjCcM~AwHnBgJ|BuK`B{H`BwHz@yDlBkIJc@Ja@~BoJ|@qDdB_HbCyJhAuELa@Ps@hAqEtAgFlAsETu@Rw@d@_BvDuNnH}YlH}YnAcFfAmEx@yDb@eCR_BRaBRoBNaBDmAHaAHgBHsBNuCHoBJsBVcIb@iKd@yKL}CZ}GF{@TmCPcBRwAXqBh@}CZyAVgAz@yCt@wBl@}Ap@}A^w@tBwDd@y@z@mAzAoB|AmB",
       "latitude_secondary": 44.5553128,
       "longitude_secondary": -88.0466444
+    },
+    {
+      "id": 853808,
+      "roadway": "WI-172",
+      "direction": "W",
+      "description": "Roadwork - Mainline Moving Lane Closure on WIS 172 WB from CTH GV | Monroe Rd (BRIDGE CROSSING) to OFF RAMP TO WEBSTER AVE. Daily from 12/17/2026 to 12/18/2026, 11:00 PM - 05:00 AM, Th, F",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.4554072678781,
+      "longitude": -87.9928479434873,
+      "last_updated": 1797347412,
+      "lanes_affected": "No Data",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "iuinGhbaxOK`@Od@gQxj@wMbd@mVx~@QRsOzj@Of@gDzMGXS|@e@fB",
+      "latitude_secondary": 44.4554737295143,
+      "longitude_secondary": -87.9930216873058
+    },
+    {
+      "id": 853809,
+      "roadway": "WI-172",
+      "direction": "E",
+      "description": "Roadwork - Mainline Moving Lane Closure on WIS 172 EB from ON RAMP FROM WEBSTER AVE to COUNTY GV|Monroe Rd (BRIDGE CROSSING). Daily from 12/17/2026 to 12/18/2026, 11:00 PM - 05:00 AM, Th, F",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.4685774960373,
+      "longitude": -88.0270071712533,
+      "last_updated": 1797347412,
+      "lanes_affected": "No Data",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "sglnGxwgxOd@cBR}@FYfD{MNg@rO{j@PSlVy~@vMcd@fQyj@Ne@Le@",
+      "latitude_secondary": 44.46839436695,
+      "longitude_secondary": -88.0265133591038
     }
   ]
 }
