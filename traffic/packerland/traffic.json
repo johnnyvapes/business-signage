@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 17, 2026 03:37 AM CST",
+  "updated_local": "Dec 17, 2026 10:27 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 8,
+  "incident_count": 9,
   "segments": [
     {
       "id": "4008",
@@ -26,7 +26,7 @@
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
       "current_minutes": "16",
-      "delay_minutes": "0",
+      "delay_minutes": "1",
       "status": "Normal",
       "waypoints": [
         [
@@ -437,7 +437,7 @@
       "lanes_affected": "2 lane(s) of 4 blocked.",
       "is_full_closure": false,
       "event_subtype": "roadwork",
-      "encoded_polyline": "qyunGtxxwOu@tB}@bD]tA[xAQ|@S~@SxAU|AYpCS~BInAQtDGtB]jI_@vI[nH[vHc@fKIrBIbBO|BGjAMxAWbCUdBi@bDo@|CuAxF{@jDkIl\\_BrGqBhIoFfTYjA[pASr@}EzRU|@oC~KuDbO{D~OK`@Kd@[lAiA~EiCrLuC`NgBlIoBdJkFxVqGpZmB`Js@lD}@bE}@rDu@pCy@nCo@pBgC`HsA|CwAzCyAvCU\\m@dAwBhDiAdB_EfGgAzAoEzGmHvKaQ~VmBlC_CpDkEzGeCtD",
+      "encoded_polyline": "qyunGtxxwOu@tB}@bD]tA[xAQ|@S~@SxAU|AYpCS~BInAQtDGtB]jI_@vI[nH[vHc@fKIrBIbBO|BGjAMxAWbCUdBi@bDo@|CuAxF{@jDkIl\\_BrGqBhIoFfTYjA[pASr@}EzRU|@oC~KuDbO{D~OK`@Kd@[lAiA~EiCrLuC`NgBlIoBdJkFxVqGpZmB`Js@lD}@bE}@rDu@pCy@nCo@pBgC`HsA|CwAzCyAvCU\\m@dAwBhDiAdB_EfGgAzAoEzGmHvKaQ~VmBlC_CpDkEzGgCvD",
       "latitude_secondary": 44.5176083,
       "longitude_secondary": -87.9505155
     },
@@ -542,6 +542,23 @@
       "encoded_polyline": "sglnGxwgxOd@cBR}@FYfD{MNg@rO{j@PSlVy~@vMcd@fQyj@Ne@Le@",
       "latitude_secondary": 44.46839436695,
       "longitude_secondary": -88.0265133591038
+    },
+    {
+      "id": 855135,
+      "roadway": "I-41",
+      "direction": "s",
+      "description": "I-41 South 0.7 miles beyond Ramp from County F/Scheuring Rd. Offramp to Scheuring Rd is closed due to a crash.",
+      "severity": "1",
+      "event_type": "accidentsAndIncidents",
+      "latitude": 44.42233,
+      "longitude": -88.125545,
+      "last_updated": 1797511304,
+      "lanes_affected": "Shoulder blocked.",
+      "is_full_closure": false,
+      "event_subtype": "Crash",
+      "encoded_polyline": "qfcnGt_{xO",
+      "latitude_secondary": null,
+      "longitude_secondary": null
     }
   ]
 }

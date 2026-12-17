@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 17, 2026 03:37 AM CST",
+  "updated_local": "Dec 17, 2026 10:27 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 2,
+  "incident_count": 4,
   "segments": [
     {
       "id": "803",
@@ -52,9 +52,9 @@
       "roadway": "I-39/US 51 ",
       "description": "US 51 NB BUS 51 to WIS 29 West",
       "normal_minutes": "6",
-      "current_minutes": "7",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "6",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.863855,
@@ -110,9 +110,9 @@
       "roadway": "US 51 ",
       "description": "US 51 SB County WW to WIS 29 West",
       "normal_minutes": "4",
-      "current_minutes": "4",
+      "current_minutes": "5",
       "delay_minutes": "0",
-      "status": "Normal",
+      "status": "Slow",
       "waypoints": [
         [
           45.025333,
@@ -137,8 +137,8 @@
       "roadway": "WIS 29 ",
       "description": "WIS 29 EB County O to US 51",
       "normal_minutes": "4",
-      "current_minutes": "6",
-      "delay_minutes": "2",
+      "current_minutes": "5",
+      "delay_minutes": "1",
       "status": "Slow",
       "waypoints": [
         [
@@ -221,6 +221,40 @@
       "encoded_polyline": "surqGxcfbPenAzI}@Jy@J_AP_AToBn@q@XaAf@w@b@w@f@u@j@s@j@sFhFm@~@sD`FmIbPcD~EsClC_ClAyHx@_APiB?kMrAwEL{@GmEy@kCKcLgAwRmB[KgR_CuAAeCk@qWsCuHmCcH{FwE{FuByDmBuFuCoMmBuFqB_EeFuGuCsBq{@id@ka@yW{QaEgSe@q@S_DJmhB{DqHs@_RoEyr@sTeDk@_WgAkOVctA~Q",
       "latitude_secondary": 44.9930615400755,
       "longitude_secondary": -89.6570861679751
+    },
+    {
+      "id": 855329,
+      "roadway": "US-51",
+      "direction": "N",
+      "description": "Roadwork - Mainline Right Lane Closed on US 51 NB from OFF RAMP TO SHERMAN ST to OFF RAMP TO STEWART AVE. Daily from 12/22/2026 to 12/23/2026, 08:00 AM - 04:00 PM, T, W",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.9489725630643,
+      "longitude": -89.6666796366173,
+      "last_updated": 1797521406,
+      "lanes_affected": "2 lane(s) of 4 blocked.",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "abjqGv_hbPuM@mO`@",
+      "latitude_secondary": 44.9491333110945,
+      "longitude_secondary": -89.666680224844
+    },
+    {
+      "id": 855330,
+      "roadway": "US-51",
+      "direction": "N",
+      "description": "Roadwork - Mainline Right Lane Closed on US 51 NB from OFF RAMP TO BRIDGE ST to OFF RAMP TO COUNTY U. Daily from 12/21/2026 to 12/22/2026, 08:00 AM - 04:00 PM, M, T",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.9680322706769,
+      "longitude": -89.656264226014,
+      "last_updated": 1797521406,
+      "lanes_affected": "2 lane(s) of 4 blocked.",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "eymqGr~ebPaC?cX~AaXxA",
+      "latitude_secondary": 44.9686775243148,
+      "longitude_secondary": -89.6562628870332
     }
   ]
 }
