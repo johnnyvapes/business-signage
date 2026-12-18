@@ -14,19 +14,19 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Dec 18, 2026 12:47 PM CST",
+  "updated_local": "Dec 18, 2026 04:42 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 6,
+  "incident_count": 5,
   "segments": [
     {
       "id": "4008",
       "roadway": "I-41 ",
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
-      "current_minutes": "18",
-      "delay_minutes": "2",
+      "current_minutes": "17",
+      "delay_minutes": "1",
       "status": "Moderate",
       "waypoints": [
         [
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "21",
-      "delay_minutes": "4",
-      "status": "Slow",
+      "current_minutes": "17",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524762,
@@ -301,9 +301,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "20",
-      "delay_minutes": "5",
-      "status": "Slow",
+      "current_minutes": "16",
+      "delay_minutes": "1",
+      "status": "Moderate",
       "waypoints": [
         [
           44.524684,
@@ -423,23 +423,6 @@
       "encoded_polyline": "yqunGxadxOw@bFcCjIwAhG",
       "latitude_secondary": 44.5165677848871,
       "longitude_secondary": -88.0092706876907
-    },
-    {
-      "id": 855339,
-      "roadway": "I-41",
-      "direction": "S",
-      "description": "Roadwork - Mainline Left Shoulder Closed on I-41 SB from LITTLE RAPIDS RD (BRIDGE CROSSING) to LITTLE RAPIDS RD (BRIDGE CROSSING). Daily from 12/18/2026 to 12/18/2026, 09:00 AM - 03:00 PM, F",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.4075950907776,
-      "longitude": -88.142515164291,
-      "last_updated": 1797521406,
-      "lanes_affected": "2 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "oj`nGvi~xOrHfIj_@hb@vB~B",
-      "latitude_secondary": 44.4060649929011,
-      "longitude_secondary": -88.1441622080915
     },
     {
       "id": 856021,
