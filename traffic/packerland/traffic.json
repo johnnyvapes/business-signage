@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 20, 2026 07:11 AM CST",
+  "updated_local": "Dec 20, 2026 12:15 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 7,
+  "incident_count": 5,
   "segments": [
     {
       "id": "4008",
@@ -491,40 +491,6 @@
       "encoded_polyline": "qllnG`ehxOBE~DeOR}@FYfD{MNg@rO{j@PSlVy~@vMcd@vQ_l@nIqZrA}H\\_IVwVBsA?]PqS^eDn@{R",
       "latitude_secondary": 44.4693521215449,
       "longitude_secondary": -88.0290960648628
-    },
-    {
-      "id": 857067,
-      "roadway": "Packers Game",
-      "direction": "u",
-      "description": "Packers Game",
-      "severity": "1",
-      "event_type": "specialEvents",
-      "latitude": 44.500796,
-      "longitude": -88.06053,
-      "last_updated": 1797771673,
-      "lanes_affected": "No lanes blocked.",
-      "is_full_closure": false,
-      "event_subtype": "Lambeau Field Event",
-      "encoded_polyline": "_qrnGhinxO",
-      "latitude_secondary": null,
-      "longitude_secondary": null
-    },
-    {
-      "id": 857068,
-      "roadway": "Packers Game",
-      "direction": "undefined",
-      "description": "Roadwork - Packers Game",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.500796,
-      "longitude": -88.06053,
-      "last_updated": 1797771673,
-      "lanes_affected": "0 lane(s) of 1 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "_qrnGhinxO??",
-      "latitude_secondary": 44.500796,
-      "longitude_secondary": -88.06053
     }
   ]
 }
