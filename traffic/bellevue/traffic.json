@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Dec 20, 2026 12:07 AM CST",
+  "updated_local": "Dec 20, 2026 07:11 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 6,
+  "incident_count": 7,
   "segments": [
     {
       "id": "4008",
@@ -493,21 +493,38 @@
       "longitude_secondary": -88.0290960648628
     },
     {
-      "id": 857042,
-      "roadway": "I-41",
-      "direction": "n",
-      "description": "I-41 North 3.4 miles beyond Ramp from County S. The right shoulder is blocked due to a disabled vehicle.",
+      "id": 857067,
+      "roadway": "Packers Game",
+      "direction": "u",
+      "description": "Packers Game",
       "severity": "1",
-      "event_type": "accidentsAndIncidents",
-      "latitude": 44.426397,
-      "longitude": -88.118595,
-      "last_updated": 1797744996,
-      "lanes_affected": "Shoulder blocked.",
+      "event_type": "specialEvents",
+      "latitude": 44.500796,
+      "longitude": -88.06053,
+      "last_updated": 1797771673,
+      "lanes_affected": "No lanes blocked.",
       "is_full_closure": false,
-      "event_subtype": "Disabled Vehicle",
-      "encoded_polyline": "_`dnGdtyxO",
+      "event_subtype": "Lambeau Field Event",
+      "encoded_polyline": "_qrnGhinxO",
       "latitude_secondary": null,
       "longitude_secondary": null
+    },
+    {
+      "id": 857068,
+      "roadway": "Packers Game",
+      "direction": "undefined",
+      "description": "Roadwork - Packers Game",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.500796,
+      "longitude": -88.06053,
+      "last_updated": 1797771673,
+      "lanes_affected": "0 lane(s) of 1 blocked.",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "_qrnGhinxO??",
+      "latitude_secondary": 44.500796,
+      "longitude_secondary": -88.06053
     }
   ]
 }
