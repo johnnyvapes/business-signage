@@ -1,5 +1,25 @@
 [
   {
+    "review_id": "ChZDSUhNMG9nS0VJQ0FnSUR1MF9lRkpREAE",
+    "place_id": "0x880337f8934db437:0",
+    "author": "Bradley Miller",
+    "rating": 5.0,
+    "description": {
+      "en": "I had trouble with my new Flytlab and upon returning to the store they replaced it. Twice. The last one he gave me is a wonderful piece of technology. He runs the shop like a wise sage and the customer service is second to none."
+    },
+    "likes": 1,
+    "user_images": [],
+    "author_profile_url": "https://www.google.com/maps/contrib/100211177820985814271/reviews?hl=en",
+    "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocLIHKqqz99M3HBUWt5hkxaiE-Qn8EAWl8oRdbygMS8o7RDYgA=w36-h36-p-rp-mo-br100",
+    "owner_responses": {},
+    "sub_ratings": {},
+    "created_date": "2026-12-21T09:59:13.449369+00:00",
+    "review_date": "2022-12-22T09:59:13+00:00",
+    "last_modified_date": "2026-12-21T09:59:13.449369+00:00",
+    "company": "Johnny Vapes Manitowoc",
+    "source": "Google Maps"
+  },
+  {
     "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xKdVJsOUJhMk40V0dkUldIVlRZMGRLZDNBMWEwRRAB",
     "place_id": "0x880337f8934db437:0",
     "author": "steve gauthier",
@@ -13,9 +33,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocJCpeDsMmDx_zGVeQwHvczbTG9g946eAien0LszKEXiwl-Yh0Ei=w36-h36-p-rp-mo-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-19T08:51:56.270884+00:00",
-    "review_date": "2026-04-23T08:51:56+00:00",
-    "last_modified_date": "2026-12-19T08:51:56.270884+00:00",
+    "created_date": "2026-12-21T09:59:13.341649+00:00",
+    "review_date": "2026-04-25T09:59:13+00:00",
+    "last_modified_date": "2026-12-21T09:59:13.341649+00:00",
     "company": "Johnny Vapes Manitowoc",
     "source": "Google Maps"
   },
@@ -33,29 +53,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a/ACg8ocIKAeQoERK0q1pllUKP5mPiNSvUqtIr8Ml2P-GGAk6wsXwNew=w36-h36-p-rp-mo-ba12-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-19T08:51:56.133873+00:00",
-    "review_date": "2023-12-20T08:51:56+00:00",
-    "last_modified_date": "2026-12-19T08:51:56.133873+00:00",
-    "company": "Johnny Vapes Manitowoc",
-    "source": "Google Maps"
-  },
-  {
-    "review_id": "ChZDSUhNMG9nS0VKdXlxc1BLckx1bEdnEAE",
-    "place_id": "0x880337f8934db437:0",
-    "author": "Ellie",
-    "rating": 5.0,
-    "description": {
-      "en": "Ten stars for Owen! Best customer service ever and definitely the best vape shop in town. No need to see any of the “other shops” because Johnny Vapes exists."
-    },
-    "likes": 0,
-    "user_images": [],
-    "author_profile_url": "https://www.google.com/maps/contrib/101821125918885669527/reviews?hl=en",
-    "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjXgV89QL8U3uv5zTEyrb8R5UA-JybgTwtPA6rKocnxByyjwwU4=w36-h36-p-rp-mo-ba12-br100",
-    "owner_responses": {},
-    "sub_ratings": {},
-    "created_date": "2026-12-19T08:51:55.935343+00:00",
-    "review_date": "2025-12-19T08:51:55+00:00",
-    "last_modified_date": "2026-12-19T08:51:55.935343+00:00",
+    "created_date": "2026-12-21T09:59:13.229078+00:00",
+    "review_date": "2023-12-22T09:59:13+00:00",
+    "last_modified_date": "2026-12-21T09:59:13.229078+00:00",
     "company": "Johnny Vapes Manitowoc",
     "source": "Google Maps"
   },
@@ -73,9 +73,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjUQYSbgNBS89oVVn8xHzFIJ5ip3UZX0mYIAnyP2ZBssSuGvVE1v=w36-h36-p-rp-mo-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-19T08:51:55.798316+00:00",
-    "review_date": "2025-12-19T08:51:55+00:00",
-    "last_modified_date": "2026-12-19T08:51:55.798316+00:00",
+    "created_date": "2026-12-21T09:59:13.065519+00:00",
+    "review_date": "2025-12-21T09:59:13+00:00",
+    "last_modified_date": "2026-12-21T09:59:13.065519+00:00",
     "company": "Johnny Vapes Manitowoc",
     "source": "Google Maps"
   }
