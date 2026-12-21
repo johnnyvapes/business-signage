@@ -14,7 +14,7 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 21, 2026 02:45 AM CST",
+  "updated_local": "Dec 21, 2026 12:51 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
@@ -212,15 +212,15 @@
       "description": "Roadwork - Mainline Right Lane Closed on US 51 NB from OFF RAMP TO BRIDGE ST to OFF RAMP TO COUNTY U. Daily from 12/21/2026 to 12/22/2026, 08:00 AM - 04:00 PM, M, T",
       "severity": "Unknown",
       "event_type": "roadwork",
-      "latitude": 44.9680322706769,
-      "longitude": -89.656264226014,
+      "latitude": 44.9694925,
+      "longitude": -89.6560568,
       "last_updated": 1797521406,
       "lanes_affected": "2 lane(s) of 4 blocked.",
       "is_full_closure": false,
       "event_subtype": "roadwork",
-      "encoded_polyline": "eymqGr~ebPaC?cX~AaXxA",
-      "latitude_secondary": 44.9686775243148,
-      "longitude_secondary": -89.6562628870332
+      "encoded_polyline": "ibnqGj}ebP[@a@DeH`@}Lj@yAPcCJuF`@sDV",
+      "latitude_secondary": 44.9696281,
+      "longitude_secondary": -89.6560733
     }
   ]
 }

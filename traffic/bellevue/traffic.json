@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Dec 21, 2026 02:45 AM CST",
+  "updated_local": "Dec 21, 2026 12:51 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 7,
+  "incident_count": 5,
   "segments": [
     {
       "id": "4008",
@@ -118,9 +118,9 @@
       "roadway": "WIS 29/32 ",
       "description": "Sign 506 WIS 29 @ E of County FF to WIS 57 via I-43",
       "normal_minutes": "9",
-      "current_minutes": "73",
-      "delay_minutes": "64",
-      "status": "Very Slow",
+      "current_minutes": "9",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.55739,
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "73",
-      "delay_minutes": "56",
-      "status": "Very Slow",
+      "current_minutes": "17",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524762,
@@ -301,9 +301,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "27",
-      "delay_minutes": "12",
-      "status": "Very Slow",
+      "current_minutes": "15",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524684,
@@ -375,9 +375,9 @@
       "roadway": "I-43 ",
       "description": "Sign 512 I-43 NB to Lineville Rd via I-43/I-41",
       "normal_minutes": "13",
-      "current_minutes": "108",
-      "delay_minutes": "95",
-      "status": "Very Slow",
+      "current_minutes": "13",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.438024,
@@ -491,40 +491,6 @@
       "encoded_polyline": "qllnG`ehxOBE~DeOR}@FYfD{MNg@rO{j@PSlVy~@vMcd@vQ_l@nIqZrA}H\\_IVwVBsA?]PqS^eDn@{R",
       "latitude_secondary": 44.4693521215449,
       "longitude_secondary": -88.0290960648628
-    },
-    {
-      "id": 857431,
-      "roadway": "I-43",
-      "direction": "s",
-      "description": "I-43 CLOSED in BOTH DIRECTIONS from WIS 54/57 to 0.2 miles beyond Mason St (MM: 186.4), due to a crash. Use alternate route.\nNorthbound traffic use Mason St Eastbound to CTH EA North, then West on WIS 54/57 to return to I-43 north.\nSouthbound follow in reverse.",
-      "severity": "4",
-      "event_type": "closures",
-      "latitude": 44.519434,
-      "longitude": -87.963221,
-      "last_updated": 1797839825,
-      "lanes_affected": "All lanes closed.",
-      "is_full_closure": true,
-      "event_subtype": "Crash",
-      "encoded_polyline": "mevnGbi{wOLqDb@iKd@{KL}CZ}GF{@RkCPcBTyAXoBh@_DXyAVgAz@yCt@uBj@}Ap@}A^w@tBwDd@w@z@mAzAoBnBaC`IsJ`CsCbBuBfBwBtAcBpAaBnB}BjB_CnBwB`BcBhAaA`BqAfAo@vAu@|Au@fBq@pAa@lAWn@OrAS`BOl@EpAIhBEt@@~@@h@DjAHl@HdAP|B\\xAV`C`@|Cf@jGdAdEp@|F`AfGbAhJ~AbHhAxHrAfFx@J@",
-      "latitude_secondary": 44.487261,
-      "longitude_secondary": -87.940713
-    },
-    {
-      "id": 857437,
-      "roadway": "I-43",
-      "direction": "n",
-      "description": "I-43 CLOSED in BOTH DIRECTIONS from WIS 54/57 to 0.2 miles beyond Mason St (MM: 186.4), due to a crash. Use alternate route.\nNorthbound traffic use Mason St Eastbound to CTH EA North, then West on WIS 54/57 to return to I-43 north.\nSouthbound follow in reverse.",
-      "severity": "4",
-      "event_type": "closures",
-      "latitude": 44.487202,
-      "longitude": -87.940275,
-      "last_updated": 1797839825,
-      "lanes_affected": "All lanes closed.",
-      "is_full_closure": true,
-      "event_subtype": "Crash",
-      "encoded_polyline": "_|onGvyvwOWEk@KqCe@_Dg@sOgCwPqCoDm@kHmAgDk@}Ce@aFy@iAQaCa@_BS}@Ik@CiAGu@A_A~~~~~~B_A@uAFoBNgANeAPaATm@N{@VwAf@cA^s@ZcB|@s@b@w@j@}@n@q@l@mAfAcBbBwBfCs@x@cBpBqA~AmAxAmBzBeD~DgBvBkFnGgAnA{BlCaBvBm@~@y@lAa@p@q@lAaApB]v@a@~@Qf@_@dAg@rA{@bD]vA[xAQ|@S~@UxAUzAYrCS~BInAQrDGtB_@lIK`C",
-      "latitude_secondary": 44.519424,
-      "longitude_secondary": -87.959772
     }
   ]
 }
