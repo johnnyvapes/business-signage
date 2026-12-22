@@ -14,7 +14,7 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Dec 22, 2026 02:44 AM CST",
+  "updated_local": "Dec 22, 2026 10:39 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
@@ -195,15 +195,15 @@
       "description": "Roadwork - Mainline Right Lane Closed on US 51 NB from OFF RAMP TO SHERMAN ST to OFF RAMP TO STEWART AVE. Daily from 12/22/2026 to 12/23/2026, 08:00 AM - 04:00 PM, T, W",
       "severity": "Unknown",
       "event_type": "roadwork",
-      "latitude": 44.9489725630643,
-      "longitude": -89.6666796366173,
+      "latitude": 44.9533848,
+      "longitude": -89.6665683,
       "last_updated": 1797521406,
       "lanes_affected": "2 lane(s) of 4 blocked.",
       "is_full_closure": false,
       "event_subtype": "roadwork",
-      "encoded_polyline": "abjqGv_hbPuM@mO`@",
-      "latitude_secondary": 44.9491333110945,
-      "longitude_secondary": -89.666680224844
+      "encoded_polyline": "s}jqG`_hbPqBD",
+      "latitude_secondary": 44.9539509,
+      "longitude_secondary": -89.6666008
     },
     {
       "id": 855330,
