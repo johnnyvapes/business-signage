@@ -14,20 +14,20 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 23, 2026 11:11 AM CST",
+  "updated_local": "Dec 23, 2026 04:49 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 5,
+  "incident_count": 1,
   "segments": [
     {
       "id": "4008",
       "roadway": "I-41 ",
       "description": "PCMS Packer Games I-41 SB from WIS 32 to WIS 441",
       "normal_minutes": "16",
-      "current_minutes": "21",
-      "delay_minutes": "5",
-      "status": "Slow",
+      "current_minutes": "16",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.451904,
@@ -254,9 +254,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring Rd VIA I-43/HWY 172",
       "normal_minutes": "17",
-      "current_minutes": "27",
-      "delay_minutes": "10",
-      "status": "Very Slow",
+      "current_minutes": "17",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524762,
@@ -301,9 +301,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "26",
-      "delay_minutes": "11",
-      "status": "Very Slow",
+      "current_minutes": "15",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524684,
@@ -423,74 +423,6 @@
       "encoded_polyline": "yqunGxadxOw@bFcCjIwAhG",
       "latitude_secondary": 44.5165677848871,
       "longitude_secondary": -88.0092706876907
-    },
-    {
-      "id": 856021,
-      "roadway": "WI-32",
-      "direction": "N",
-      "description": "Roadwork - Mainline Right Shoulder Closed on WIS 32 NB from US 41 NB to LOMBARDI AVE. Daily from 12/21/2026 to 12/23/2026, 07:00 AM - 02:00 PM, M, T, W",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.4572658713222,
-      "longitude": -88.0766857244689,
-      "last_updated": 1797615906,
-      "lanes_affected": "1 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "}`jnGhnqxOIU_BiBeFiDsCyBiOmL{HkFuPqM{b@q[eT}OU?We@qHsFuBeB{CqBmGkE_SyO{KeKub@cb@mJqIiNkN{ByC{AiA",
-      "latitude_secondary": 44.4573248094571,
-      "longitude_secondary": -88.0765773261973
-    },
-    {
-      "id": 856022,
-      "roadway": "WI-32",
-      "direction": "S",
-      "description": "Roadwork - Mainline Right Shoulder Closed on WIS 32 SB from COUNTY VK to US 41 (TERMINI). Daily from 12/21/2026 to 12/23/2026, 07:00 AM - 02:00 PM, M, T, W",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.4966339526096,
-      "longitude": -88.0425975917458,
-      "last_updated": 1797615906,
-      "lanes_affected": "1 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "}vqnGfyjxOvAfAzBxChNjNlJpItb@bb@zKdK~RxOlGjEzCpBtBdBpHrFVd@T?dT|Ozb@p[tPpMzHjFhOlLrCxBdFhD~AhBJV",
-      "latitude_secondary": 44.4961879463615,
-      "longitude_secondary": -88.0429606584457
-    },
-    {
-      "id": 856023,
-      "roadway": "WI-172",
-      "direction": "W",
-      "description": "Roadwork - Mainline Right Shoulder Closed on WIS 172 WB from ON RAMP FROM IH-43 SB to OFF RAMP TO WEBSTER AVE. Daily from 12/21/2026 to 12/23/2026, 07:00 AM - 02:00 PM, M, T, W",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.453121441606,
-      "longitude": -87.9737917944838,
-      "last_updated": 1797615906,
-      "lanes_affected": "1 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "_ginGdk}wOJlWLJQpS?\\CrAWvV]~HsA|HoIpZwQ~k@wMbd@mVx~@QRsOzj@Of@gDzMGXS|@_EdOEH",
-      "latitude_secondary": 44.4530583584894,
-      "longitude_secondary": -87.9776957491701
-    },
-    {
-      "id": 856024,
-      "roadway": "WI-172",
-      "direction": "E",
-      "description": "Roadwork - Mainline Right Shoulder Closed on WIS 172 EB from ON RAMP FROM WEBSTER AVE to OFF RAMP TO IH-43 NB. Daily from 12/21/2026 to 12/23/2026, 07:00 AM - 02:00 PM, M, T, W",
-      "severity": "Unknown",
-      "event_type": "roadwork",
-      "latitude": 44.4693707755904,
-      "longitude": -88.02913345444,
-      "last_updated": 1797615906,
-      "lanes_affected": "1 lane(s) of 4 blocked.",
-      "is_full_closure": false,
-      "event_subtype": "roadwork",
-      "encoded_polyline": "qllnG`ehxOBE~DeOR}@FYfD{MNg@rO{j@PSlVy~@vMcd@vQ_l@nIqZrA}H\\_IVwVBsA?]PqS^eDn@{R",
-      "latitude_secondary": 44.4693521215449,
-      "longitude_secondary": -88.0290960648628
     }
   ]
 }
