@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Dec 26, 2026 11:59 AM CST",
+  "updated_local": "Dec 26, 2026 03:40 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 2,
+  "incident_count": 1,
   "segments": [
     {
       "id": "4008",
@@ -423,23 +423,6 @@
       "encoded_polyline": "yqunGxadxOw@bFcCjIwAhG",
       "latitude_secondary": 44.5165677848871,
       "longitude_secondary": -88.0092706876907
-    },
-    {
-      "id": 860049,
-      "roadway": "I-43",
-      "direction": "n",
-      "description": "I-43 North 0.4 miles beyond Ramp from US 141. The right shoulder is blocked due to a disabled vehicle.",
-      "severity": "1",
-      "event_type": "accidentsAndIncidents",
-      "latitude": 44.43882,
-      "longitude": -87.929217,
-      "last_updated": 1798305706,
-      "lanes_affected": "Shoulder blocked.",
-      "is_full_closure": false,
-      "event_subtype": "Disabled Vehicle",
-      "encoded_polyline": "smfnGrttwO",
-      "latitude_secondary": null,
-      "longitude_secondary": null
     }
   ]
 }
