@@ -13,9 +13,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjV4M7wQgI9Fh-Xwn34e4B2yzq7nK7EtHr2EjgzME5zz_jzcsBD77Q=w36-h36-p-rp-mo-ba12-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-27T09:42:25.512360+00:00",
-    "review_date": "2025-12-27T09:42:25+00:00",
-    "last_modified_date": "2026-12-27T09:42:25.512360+00:00",
+    "created_date": "2026-12-29T10:18:52.080973+00:00",
+    "review_date": "2025-12-29T10:18:52+00:00",
+    "last_modified_date": "2026-12-29T10:18:52.080973+00:00",
     "company": "Johnny Vapes Packerland",
     "source": "Google Maps"
   },
@@ -33,9 +33,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjXoxYG_C50j4EFRVDymiIZdEaiMrSi-qg2hPnEAKLxwa0PZoXHA=w36-h36-p-rp-mo-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-27T09:42:25.391638+00:00",
-    "review_date": "2023-12-28T09:42:25+00:00",
-    "last_modified_date": "2026-12-27T09:42:25.391638+00:00",
+    "created_date": "2026-12-29T10:18:51.971193+00:00",
+    "review_date": "2023-12-30T10:18:51+00:00",
+    "last_modified_date": "2026-12-29T10:18:51.971193+00:00",
     "company": "Johnny Vapes Packerland",
     "source": "Google Maps"
   },
@@ -53,31 +53,9 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjWdgen6zGAONWSKOoOmXMEzgvSsXKyvQFRmYeNnJ2dzTi3yWZdQ=w36-h36-p-rp-mo-ba12-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-27T09:42:25.200712+00:00",
-    "review_date": "2025-12-27T09:42:25+00:00",
-    "last_modified_date": "2026-12-27T09:42:25.200712+00:00",
-    "company": "Johnny Vapes Packerland",
-    "source": "Google Maps"
-  },
-  {
-    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUenNEVXJnRRAB",
-    "place_id": "0x8802f753ab44ef43:0",
-    "author": "Jeremy Smith",
-    "rating": 5.0,
-    "description": {
-      "en": "These THCA carts are fire! Give them a try! The distillate is saucy and never clogs on me. If you’re looking for a local and authentic thca product, give these a try!"
-    },
-    "likes": 0,
-    "user_images": [
-      "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgg7YHMCNi_hMK7WAhaM-2Gf0YYEqMPptcpht3LDxyYyHT8BwO88iC9NkuVu7YZxEKWA0EHlvvPrxpCE14UEvVWE5V9oST1jbMVcu1Fxyz3-3wBztL8-c_NMVndAeBOoC-De-Mk=w600-h450-p-k-no"
-    ],
-    "author_profile_url": "https://www.google.com/maps/contrib/111026306048142263699/reviews?hl=en",
-    "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjW5xFCw5sXmizWOUHknymOpIVU4XOX0WBCRMndsSWdUmSzRBVk=w36-h36-p-rp-mo-br100",
-    "owner_responses": {},
-    "sub_ratings": {},
-    "created_date": "2026-12-27T09:42:25.073856+00:00",
-    "review_date": "2024-12-27T09:42:25+00:00",
-    "last_modified_date": "2026-12-27T09:42:25.073856+00:00",
+    "created_date": "2026-12-29T10:18:51.803230+00:00",
+    "review_date": "2025-12-29T10:18:51+00:00",
+    "last_modified_date": "2026-12-29T10:18:51.803230+00:00",
     "company": "Johnny Vapes Packerland",
     "source": "Google Maps"
   },
@@ -95,9 +73,31 @@
     "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjXwieBKQEVJYDjTeMhSSie-JZ994eSAVwr1sqm98M8U_KHWlNQj=w36-h36-p-rp-mo-ba12-br100",
     "owner_responses": {},
     "sub_ratings": {},
-    "created_date": "2026-12-27T09:42:24.946770+00:00",
-    "review_date": "2026-04-01T09:42:24+00:00",
-    "last_modified_date": "2026-12-27T09:42:24.946770+00:00",
+    "created_date": "2026-12-29T10:18:51.695850+00:00",
+    "review_date": "2026-04-03T10:18:51+00:00",
+    "last_modified_date": "2026-12-29T10:18:51.695850+00:00",
+    "company": "Johnny Vapes Packerland",
+    "source": "Google Maps"
+  },
+  {
+    "review_id": "ChdDSUhNMG9nS0VJQ0FnSURUenNEVXJnRRAB",
+    "place_id": "0x8802f753ab44ef43:0",
+    "author": "Jeremy Smith",
+    "rating": 5.0,
+    "description": {
+      "en": "These THCA carts are fire! Give them a try! The distillate is saucy and never clogs on me. If you’re looking for a local and authentic thca product, give these a try!"
+    },
+    "likes": 0,
+    "user_images": [
+      "https://lh3.googleusercontent.com/grass-cs/AL4_8WgNiMN5trFj5jDD8JgCQrYmv1f4zbEkrnJ0YYnh9Lojr5-dCjUAOqhVn-FAn-fx0WWBhVyqQPe9pFNwLxfvPRB3YXR0pJVzqJ2DjzpmDS7lWeHtCUqXsw6mTXczJM1biL-lTuWO=w600-h450-p-k-no"
+    ],
+    "author_profile_url": "https://www.google.com/maps/contrib/111026306048142263699/reviews?hl=en",
+    "profile_picture": "https://lh3.googleusercontent.com/a-/ALV-UjW5xFCw5sXmizWOUHknymOpIVU4XOX0WBCRMndsSWdUmSzRBVk=w36-h36-p-rp-mo-br100",
+    "owner_responses": {},
+    "sub_ratings": {},
+    "created_date": "2026-12-29T10:18:51.577436+00:00",
+    "review_date": "2024-12-29T10:18:51+00:00",
+    "last_modified_date": "2026-12-29T10:18:51.577436+00:00",
     "company": "Johnny Vapes Packerland",
     "source": "Google Maps"
   }
