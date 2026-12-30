@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "packerland"
   },
-  "updated_local": "Dec 29, 2026 12:44 PM CST",
+  "updated_local": "Dec 29, 2026 06:25 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 1,
+  "incident_count": 2,
   "segments": [
     {
       "id": "4008",
@@ -301,9 +301,9 @@
       "roadway": "WIS 54/57 ",
       "description": "Sign 511 WB HWY 54/57 @ County EA to Scheuring VIA I-43/41",
       "normal_minutes": "15",
-      "current_minutes": "16",
-      "delay_minutes": "1",
-      "status": "Moderate",
+      "current_minutes": "15",
+      "delay_minutes": "0",
+      "status": "Normal",
       "waypoints": [
         [
           44.524684,
@@ -423,6 +423,23 @@
       "encoded_polyline": "yqunGxadxOw@bFcCjIwAhG",
       "latitude_secondary": 44.5165677848871,
       "longitude_secondary": -88.0092706876907
+    },
+    {
+      "id": 862057,
+      "roadway": "I-41",
+      "direction": "N",
+      "description": "Roadwork - Ramp Left Lane Closed on I-41 NB at OFF RAMP TO COUNTY VK. Daily from 01/04/2027 to 01/04/2027, 09:00 AM - 02:00 PM, M",
+      "severity": "Unknown",
+      "event_type": "roadwork",
+      "latitude": 44.5077021403205,
+      "longitude": -88.0823609511588,
+      "last_updated": 1798586959,
+      "lanes_affected": "2 lane(s) of 4 blocked.",
+      "is_full_closure": false,
+      "event_subtype": "roadwork",
+      "encoded_polyline": "c|snGvqrxO??",
+      "latitude_secondary": 44.5077021403205,
+      "longitude_secondary": -88.0823609511588
     }
   ]
 }
