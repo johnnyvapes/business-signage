@@ -14,11 +14,11 @@
     "generate_map": false,
     "id": "bellevue"
   },
-  "updated_local": "Jan 1, 2027 04:39 PM CST",
+  "updated_local": "Jan 1, 2027 09:19 PM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 11,
-  "incident_count": 3,
+  "incident_count": 2,
   "segments": [
     {
       "id": "4008",
@@ -440,23 +440,6 @@
       "encoded_polyline": "c|snGvqrxO??",
       "latitude_secondary": 44.5077021403205,
       "longitude_secondary": -88.0823609511588
-    },
-    {
-      "id": 863468,
-      "roadway": "Ramp from I-41  to WI-29/32",
-      "direction": "u",
-      "description": "Ramp from I-41 South to WIS 29/32. The right shoulder is blocked due to a disabled vehicle.",
-      "severity": "1",
-      "event_type": "accidentsAndIncidents",
-      "latitude": 44.541975,
-      "longitude": -88.085137,
-      "last_updated": 1798833223,
-      "lanes_affected": "Shoulder blocked.",
-      "is_full_closure": false,
-      "event_subtype": "Disabled Vehicle",
-      "encoded_polyline": "krznGbcsxO",
-      "latitude_secondary": null,
-      "longitude_secondary": null
     }
   ]
 }
