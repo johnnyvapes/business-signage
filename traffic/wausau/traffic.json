@@ -14,11 +14,11 @@
     "generate_map": true,
     "id": "wausau"
   },
-  "updated_local": "Jan 1, 2027 09:19 PM CST",
+  "updated_local": "Jan 2, 2027 05:18 AM CST",
   "source": "511WI",
   "radius_miles": 9.0,
   "segment_count": 6,
-  "incident_count": 1,
+  "incident_count": 0,
   "segments": [
     {
       "id": "803",
@@ -187,23 +187,5 @@
       ]
     }
   ],
-  "incidents": [
-    {
-      "id": 863662,
-      "roadway": "US-51",
-      "direction": "s",
-      "description": "US 51 South 0.2 miles beyond I-39/US 51 South. The right shoulder is closed due to a disabled vehicle.",
-      "severity": "1",
-      "event_type": "accidentsAndIncidents",
-      "latitude": 44.893623,
-      "longitude": -89.640111,
-      "last_updated": 1798853997,
-      "lanes_affected": "Shoulder blocked.",
-      "is_full_closure": false,
-      "event_subtype": "Disabled Vehicle",
-      "encoded_polyline": "ch_qGtybbP",
-      "latitude_secondary": null,
-      "longitude_secondary": null
-    }
-  ]
+  "incidents": []
 }
